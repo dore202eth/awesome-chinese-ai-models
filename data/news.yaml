@@ -1,4 +1,747 @@
 news:
+- id: github-repository-update-tencent-hunyuan-movieroll-5a11dc9ed7
+  date: '2026-12-20'
+  title: 'GitHub repository update: Tencent-Hunyuan/MovieRoll'
+  summary: 'MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V & I2V)'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - movieroll
+  source:
+    type: github_release
+    name: tencent-hunyuan
+    url: https://github.com/Tencent-Hunyuan/MovieRoll
+    published_at: '2026-12-20T02:27:20Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: github-repository-update-deepseek-ai-3fs-ab016a208c
+  date: '2026-12-21'
+  title: 'GitHub repository update: deepseek-ai/3FS'
+  summary: A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - deepseek
+    models:
+    - 3fs
+  source:
+    type: github_release
+    name: deepseek
+    url: https://github.com/deepseek-ai/3FS
+    published_at: '2026-12-21T10:01:44Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - deepseek
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: qwenlm-qwen-code-cd2ce7cf40
+  date: '2026-12-20'
+  title: QwenLM/qwen-code release Release v0.30.9
+  summary: '<!-- qwen-release-notes:v1 -->  ## Highlights  - AOT installs now run JavaScript workers with the bundled interpreter,
+    keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing. ([#21495](https://github.'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - qwen
+    models:
+    - qwen-code
+  source:
+    type: github_release
+    name: qwen
+    url: https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9
+    published_at: '2026-12-20T18:54:24Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - qwen
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: qwenlm-qwen-code-a65a9c6913
+  date: '2026-12-22'
+  title: QwenLM/qwen-code release Release v0.31.0
+  summary: '<!-- qwen-release-notes:v1 -->  ## Highlights  - qwen serve --managed now supports optional MySQL 8+ databases
+    via --managed-db-url and related flags or environment variables, with embedded H2 still the default. ([#21277](https://github.com'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - qwen
+    models:
+    - qwen-code
+  source:
+    type: github_release
+    name: qwen
+    url: https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0
+    published_at: '2026-12-22T05:29:12Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - qwen
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: qwenlm-qwen-code-38d7cfdaef
+  date: '2026-12-22'
+  title: QwenLM/qwen-code release SDK TypeScript Release v0.1.60
+  summary: '## Bundled CLI Version  This SDK release bundles CLI version: 0.31.0  Source: CLI built from source (same branch/ref
+    as SDK)  ---  ## Bundled CLI Version  This SDK release bundles CLI version: 0.30.9  Source: CLI built from source (same
+    bra'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - qwen
+    models:
+    - qwen-code
+  source:
+    type: github_release
+    name: qwen
+    url: https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.60
+    published_at: '2026-12-22T06:13:22Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - qwen
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: tencent-hunyuan-movieroll-5af0fef6d2
+  date: '2026-12-20'
+  title: Tencent-Hunyuan/MovieRoll release MovieRoll v0.1.0 — Initial Release
+  summary: '## Highlights  - Initial open-source release of **MovieRoll**, a systematic framework for rolling out long-form
+    videos.  - **Inference**: Base (50-step with AnnealCFG) and Distilled (5-step) rolling video generation for T2V & I2V,
+    supportin'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - movieroll
+  source:
+    type: github_release
+    name: tencent-hunyuan
+    url: https://github.com/Tencent-Hunyuan/MovieRoll/releases/tag/v0.1.0
+    published_at: '2026-12-20T02:29:12Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: tencent-hunyuan-movieroll-7d51727315
+  date: '2026-12-20'
+  title: Tencent-Hunyuan/MovieRoll release MovieRoll v0.2.0 — Consumer GPU Support (8 GB+) & Inference Acceleration
+  summary: '## Highlights  - **8 GB+ Consumer GPU Support (`MovieRoll-Distilled` T2V & I2V)**: Automatic VRAM tiering (`--vram-mode
+    auto|8gb|12gb|16gb|24gb|32gb|off`) supporting full 1-minute (1,441-frame, 864×480 @ 24 fps) generation down to **7.13
+    Gi'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - movieroll
+  source:
+    type: github_release
+    name: tencent-hunyuan
+    url: https://github.com/Tencent-Hunyuan/MovieRoll/releases/tag/v0.2.0
+    published_at: '2026-12-20T02:30:20Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: deepseek-ai-deepseek-harness-2c1dc8eb09
+  date: '2026-12-16'
+  title: deepseek-ai/deepseek-harness release v0.3.0-rc.3
+  summary: '[中文](#cn-v0.3.0-rc.3) | [English](#en-v0.3.0-rc.3)  <h3 id="cn-v0.3.0-rc.3">新增功能</h3>  - 默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。
+    @Tuyixiang, @CreatixChu  ### 体验优化  - 优化自动电脑操作（CUA）投屏预览，并在界面中显示虚拟指针，呈现智能体操作移动轨迹和点击位置 @CreatixChu, @yudshj  ### 问题修复  -'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - deepseek
+    models:
+    - deepseek-harness
+  source:
+    type: github_release
+    name: deepseek
+    url: https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3
+    published_at: '2026-12-16T08:22:41Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - deepseek
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: deepseek-ai-deepseek-harness-2f9b160b88
+  date: '2026-12-17'
+  title: deepseek-ai/deepseek-harness release v0.3.0-rc.4
+  summary: '[中文](#cn-v0.3.0-rc.4) | [English](#en-v0.3.0-rc.4)  <h3 id="cn-v0.3.0-rc.4">体验优化</h3>  - 优化 Bash 工具的参数兼容性，执行时支持省略
+    `description` 参数直接运行命令。 @koalazf99  <h3 id="en-v0.3.0-rc.4">Improvements</h3>  - Improve Bash tool parameter compatibility
+    so'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - deepseek
+    models:
+    - deepseek-harness
+  source:
+    type: github_release
+    name: deepseek
+    url: https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4
+    published_at: '2026-12-17T11:51:53Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - deepseek
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: tencent-livoice-simul-4b-90b83a8dde
+  date: '2026-12-17'
+  title: 'Hugging Face model update: tencent/LIVoice-Simul-4B'
+  summary: 'Model card/update on Hugging Face. Tags: onnx, safetensors, streaming_si, simultaneous-translation, speech-to-speech-translation,
+    streaming, audio-to-audio, multilingual'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - livoice-simul-4b
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/LIVoice-Simul-4B
+    published_at: '2026-12-17T09:22:49.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-qwen3-8b-dspine-b16-538158fbda
+  date: '2026-12-17'
+  title: 'Hugging Face model update: tencent/Qwen3-8B-DSpine-b16'
+  summary: 'Model card/update on Hugging Face. Tags: safetensors, qwen3, custom_code, arxiv:2609.36173, license:apache-2.0,
+    region:us'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - qwen3-8b-dspine-b16
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/Qwen3-8B-DSpine-b16
+    published_at: '2026-12-17T08:44:38.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-qwen4-35b-a3b-dspine2-b8-e0a4be842b
+  date: '2026-12-18'
+  title: 'Hugging Face model update: tencent/Qwen4-35B-A3B-DSpine2-b8'
+  summary: 'Model card/update on Hugging Face. Tags: safetensors, qwen3, dspine, dspine2, speculative-decoding, draft-model,
+    sglang, text-generation'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - qwen4-35b-a3b-dspine2-b8
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8
+    published_at: '2026-12-18T11:44:33.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-wemm-decision-27b-0abdc8a924
+  date: '2026-12-21'
+  title: 'Hugging Face model update: tencent/WeMM-Decision-27B'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, qwen3_5, feature-extraction, image-text-to-text,
+    conversational, custom_code, license:apache-2.0'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - wemm-decision-27b
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/WeMM-Decision-27B
+    published_at: '2026-12-21T19:04:49.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-youtu-vl-a4b-base-dd24d2edf4
+  date: '2026-12-21'
+  title: 'Hugging Face model update: tencent/Youtu-VL-A4B-Base'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, youtu_vl_moe, text-generation, image-text-to-text,
+    conversational, custom_code, arxiv:2611.40926'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - youtu-vl-a4b-base
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/Youtu-VL-A4B-Base
+    published_at: '2026-12-21T09:58:49.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: github-repository-update-internlm-sage-sciperception-54ccedceed
+  date: '2026-12-22'
+  title: 'GitHub repository update: InternLM/Sage-SciPerception'
+  summary: 'Scientific perception for language models: connect crystals, spectra, biological sequences and biosignals through
+    trained projectors.'
+  category: open_source
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - sage-sciperception
+  source:
+    type: github_release
+    name: source
+    url: https://github.com/InternLM/Sage-SciPerception
+    published_at: '2026-12-22T06:18:46Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 78
+  decision: stable_entry
+- id: openbmb-pilotdeck-aee9bf2a1d
+  date: '2026-12-17'
+  title: OpenBMB/PilotDeck release v2026.12.17
+  summary: '## Downloads  | System | Architecture | Installer | | --- | --- | --- | | Linux | arm64 | [DEB](https://github.com/OpenBMB/PilotDeck/releases/download/v2026.12.17/PilotDeck-2026.1217.0-linux-arm64.deb)
+    | | Linux | arm64 | [RPM](https://gith'
+  category: open_source
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - pilotdeck
+  source:
+    type: github_release
+    name: source
+    url: https://github.com/OpenBMB/PilotDeck/releases/tag/v2026.12.17
+    published_at: '2026-12-17T00:55:20Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 78
+  decision: stable_entry
+- id: openbmb-pilotdeck-36f180bad1
+  date: '2026-12-18'
+  title: OpenBMB/PilotDeck release v2026.12.18
+  summary: '## Downloads  | System | Architecture | Installer | | --- | --- | --- | | Linux | arm64 | [DEB](https://github.com/OpenBMB/PilotDeck/releases/download/v2026.12.18/PilotDeck-2026.1218.0-linux-arm64.deb)
+    | | Linux | arm64 | [RPM](https://gith'
+  category: open_source
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - pilotdeck
+  source:
+    type: github_release
+    name: source
+    url: https://github.com/OpenBMB/PilotDeck/releases/tag/v2026.12.18
+    published_at: '2026-12-18T07:25:08Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 78
+  decision: stable_entry
+- id: openbmb-pilotdeck-c29a709c73
+  date: '2026-12-21'
+  title: OpenBMB/PilotDeck release v2026.12.21
+  summary: '## Downloads  | System | Architecture | Installer | | --- | --- | --- | | Linux | arm64 | [DEB](https://github.com/OpenBMB/PilotDeck/releases/download/v2026.12.21/PilotDeck-2026.1221.0-linux-arm64.deb)
+    | | Linux | arm64 | [RPM](https://gith'
+  category: open_source
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - pilotdeck
+  source:
+    type: github_release
+    name: source
+    url: https://github.com/OpenBMB/PilotDeck/releases/tag/v2026.12.21
+    published_at: '2026-12-21T04:43:39Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 78
+  decision: stable_entry
+- id: baai-innata-0-hand-61c0d86944
+  date: '2026-12-18'
+  title: 'Hugging Face model update: BAAI/Innata-0-Hand'
+  summary: 'Model card/update on Hugging Face. Tags: pytorch, safetensors, hand-pose-estimation, egocentric, 3d-hand-reconstruction,
+    arxiv:2611.30254, arxiv:2608.20308, region:us'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - innata-0-hand
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/BAAI/Innata-0-Hand
+    published_at: '2026-12-18T11:10:47.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: baai-innata-0-wam-robocasa365-fp8-smoothquant-fb4cded9d2
+  date: '2026-12-22'
+  title: 'Hugging Face model update: BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant'
+  summary: 'Model card/update on Hugging Face. Tags: safetensors, cosmos3_omni, robotics, innata-0, robocasa365, quantized,
+    fp8, custom_code'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - innata-0-wam-robocasa365-fp8-smoothquant
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant
+    published_at: '2026-12-22T03:21:47.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: baai-innata-0-wam-robocasa365-w4a8-smoothquant-awq-e2701019f4
+  date: '2026-12-22'
+  title: 'Hugging Face model update: BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ'
+  summary: 'Model card/update on Hugging Face. Tags: safetensors, cosmos3_omni, robotics, innata-0, robocasa365, quantized,
+    w4a8, custom_code'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - innata-0-wam-robocasa365-w4a8-smoothquant-awq
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ
+    published_at: '2026-12-22T03:21:52.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: baai-tac-vla-e7f81d4f39
+  date: '2026-12-18'
+  title: 'Hugging Face model update: BAAI/Tac-vla'
+  summary: 'Model card/update on Hugging Face. Tags: region:us'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - tac-vla
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/BAAI/Tac-vla
+    published_at: '2026-12-18T03:53:09.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: baai-vtla-model-cf01a57f8e
+  date: '2026-12-18'
+  title: 'Hugging Face model update: BAAI/VTLA_model'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, robotics, imitation-learning, bimanual manipulation,
+    insertion, zh, en'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - vtla-model
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/BAAI/VTLA_model
+    published_at: '2026-12-18T04:38:00.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: internlm-sage-decision-1-5-27b-dfe2494697
+  date: '2026-12-16'
+  title: 'Hugging Face model update: internlm/Sage-Decision-1.5-27B'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, qwen3_5, image-text-to-text, decision-making,
+    multimodal, structured-prediction, conversational'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - sage-decision-1-5-27b
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/internlm/Sage-Decision-1.5-27B
+    published_at: '2026-12-16T02:54:21.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: internlm-sage-decision-1-5-4b-b071d0da10
+  date: '2026-12-16'
+  title: 'Hugging Face model update: internlm/Sage-Decision-1.5-4B'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, qwen3_5, image-text-to-text, decision-making,
+    multimodal, structured-prediction, conversational'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - sage-decision-1-5-4b
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/internlm/Sage-Decision-1.5-4B
+    published_at: '2026-12-16T02:54:17.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: internlm-sage-decision-1-5-9b-6740d0d455
+  date: '2026-12-16'
+  title: 'Hugging Face model update: internlm/Sage-Decision-1.5-9B'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, qwen3_5, image-text-to-text, decision-making,
+    multimodal, structured-prediction, conversational'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - sage-decision-1-5-9b
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/internlm/Sage-Decision-1.5-9B
+    published_at: '2026-12-16T02:54:19.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: internlm-sage-evolve-35b-1aab854d0b
+  date: '2026-12-16'
+  title: 'Hugging Face model update: internlm/Sage-Evolve-35B'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, qwen3_5_moe, image-text-to-text, internlm,
+    sage-evolve, self-improvement, post-training'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - sage-evolve-35b
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/internlm/Sage-Evolve-35B
+    published_at: '2026-12-16T04:08:04.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: internlm-sage-sciperception-5c0cf834f4
+  date: '2026-12-22'
+  title: 'Hugging Face model update: internlm/Sage-SciPerception'
+  summary: 'Model card/update on Hugging Face. Tags: safetensors, scientific-perception, multimodal, projector, pytorch, chemistry,
+    biology, materials-science'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - sage-sciperception
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/internlm/Sage-SciPerception
+    published_at: '2026-12-22T03:44:16.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
 - id: qwenlm-qwen-code-feca8e8023
   date: '2026-09-26'
   title: QwenLM/qwen-code release Release v0.24.6
